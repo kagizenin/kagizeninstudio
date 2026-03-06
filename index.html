@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zenin Studio | Web Design</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f6f9ff;
+color:#1a1a1a;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(90deg,#1d4ed8,#6d28d9);
+color:white;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+margin:0;
+font-size:26px;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+
+.hero{
+padding:120px 10%;
+background:linear-gradient(135deg,#3b82f6,#8b5cf6);
+color:white;
+text-align:center;
+}
+
+.hero h2{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero h3{
+font-size:28px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+max-width:650px;
+margin:auto;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 30px;
+background:white;
+color:#1d4ed8;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+}
+
+/* SECTIONS */
+
+section{
+padding:80px 10%;
+}
+
+h2{
+text-align:center;
+color:#1d4ed8;
+margin-bottom:40px;
+}
+
+/* SERVICES */
+
+.services{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+flex:1;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+min-width:250px;
+}
+
+/* PRICING */
+
+.pricing{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.price{
+flex:1;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+text-align:center;
+min-width:250px;
+}
+
+/* CONTACT FORM */
+
+.contact{
+background:linear-gradient(135deg,#1d4ed8,#6d28d9);
+color:white;
+text-align:center;
+}
+
+form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input, textarea{
+padding:12px;
+border-radius:8px;
+border:none;
+font-size:16px;
+}
+
+button{
+padding:14px;
+border:none;
+border-radius:30px;
+background:white;
+color:#1d4ed8;
+font-weight:bold;
+cursor:pointer;
+}
+
+.contact a{
+color:#c7d2fe;
+text-decoration:none;
+}
+
+footer{
+background:#0A2540;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>Zenin Studio</h1>
+
+<nav>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h2>Humaira</h2>
+
+<h3><b>ZENIN STUDIO</b></h3>
+
+<p>
+Hi, I'm Humaira, a freelancer and founder of Zenin Studio.  
+I design modern, professional and affordable websites for businesses.  
+If you need a website for your business, store or personal brand, I can build it for you at a very affordable price.
+</p>
+
+<a class="btn" href="#contact">Build My Website</a>
+
+</section>
+
+
+<section id="services">
+
+<h2>Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Business Websites</h3>
+<p>Professional websites for businesses that want a strong online presence.</p>
+</div>
+
+<div class="card">
+<h3>E-Commerce Websites</h3>
+<p>Sell your products online with a modern store.</p>
+</div>
+
+<div class="card">
+<h3>Custom Websites</h3>
+<p>Websites designed exactly how you want them.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="pricing">
+
+<h2>Pricing</h2>
+
+<div class="pricing">
+
+<div class="price">
+<h3>Starter Website</h3>
+<p><b>₹499 – ₹999</b></p>
+<p>Perfect for beginners and small projects.</p>
+</div>
+
+<div class="price">
+<h3>Business Website</h3>
+<p><b>₹1499 – ₹3999</b></p>
+<p>Professional website for growing businesses.</p>
+</div>
+
+<div class="price">
+<h3>Advanced Website</h3>
+<p><b>Custom Pricing</b></p>
+<p>Advanced websites depending on features.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact" class="contact">
+
+<h2>Tell Me About Your Website</h2>
+
+<form action="mailto:kagizenin@gmail.com" method="post" enctype="text/plain">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" rows="6" placeholder="Describe the website you want (business, design, pages, etc.)"></textarea>
+
+<button type="submit">Send Request</button>
+
+</form>
+
+<br>
+
+<p>Email: <a href="mailto:kagizenin@gmail.com">kagizenin@gmail.com</a></p>
+<p>Instagram: <a href="https://instagram.com/zeninwebstudio">@zeninwebstudio</a></p>
+<p>Phone: <a href="tel:9073253894">9073253894</a></p>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Zenin Studio</p>
+
+</footer>
+
+</body>
+</html>
